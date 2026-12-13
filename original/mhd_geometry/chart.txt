@@ -1,0 +1,10 @@
+PASS harmonic acceleration 0
+PASS harmonic acceleration 1
+PASS harmonic acceleration 2
+PASS oriented Jacobian before stretch
+PASS total energy
+PASS transverse curvature k
+PASS pressure along u
+PASS pressure along v
+PASS arg_p
+PASS arg_q
