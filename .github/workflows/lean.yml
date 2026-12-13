@@ -1,0 +1,25 @@
+name: Lean proof check
+on: [push, pull_request, workflow_dispatch]
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: leanprover/lean-action@v1
+        with:
+          build: true
+          use-mathlib-cache: true
+      - name: Report axioms of selected results
+        run: |
+          cat > Audit.lean <<'LEAN'
+          import MHD
+          #print axioms MHD.StrongField.corrected_energy_closure
+          #print axioms MHD.StrongField.unique_band_height
+          #print axioms MHD.ClosedTube.quadratic_control
+          #print axioms MHD.ClosedTube.magnetic_energy_growth
+          #print axioms MHD.RadiusCertificates.row1
+          #print axioms MHD.RadiusCertificates.row2
+          #print axioms MHD.RadiusCertificates.row3
+          #print axioms MHD.RadiusCertificates.row4
+          LEAN
+          lake env lean Audit.lean
