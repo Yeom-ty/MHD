@@ -1,0 +1,10 @@
+Original MHD source files match manifest
+Byte-identical: chart.txt
+Byte-identical: radius.txt
+Byte-identical: triad_certificate.json
+Four scalar polynomial identities: exact
+Exact positive determinant margin: 1/2 1/128 7860529651125320698295728759/39579567929635008025000000000000
+Exact positive determinant margin: 1/4 1/48 121806686302675085591020186399/250500896093844010000000000000000
+Exact positive determinant margin: 1/8 1/40 1289499475995078438231900622279/158240693001750490000000000000000
+Exact positive determinant margin: 1/16 1/32 4152079599632635688225015551/1328647898366010000000000000000
+All exact arithmetic checks passed; Lean build not run.
