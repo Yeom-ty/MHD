@@ -1,0 +1,105 @@
+{
+  "galerkin_radius": 3,
+  "cutoff": 2,
+  "cases": [
+    {
+      "a": [
+        3,
+        5,
+        11
+      ],
+      "nu": 3,
+      "eta": 1,
+      "tau_over_pi": "1/4",
+      "seed": 729,
+      "modes": 122,
+      "signed_triples": [
+        248,
+        604,
+        12432
+      ],
+      "Y_squared": 73118,
+      "Z_squared": 547702,
+      "half_gradient_energy_derivative": "-1105480",
+      "D1": 1093264,
+      "T_near": -522,
+      "T_out": 374,
+      "T_high": 12364,
+      "Q": "14228059/684684",
+      "Qprime": "648145352/513513",
+      "R": "456091490/513513",
+      "residuals": {
+        "energy": "0",
+        "gradient": "0",
+        "normal_form": "0",
+        "corrected_energy": "0"
+      }
+    },
+    {
+      "a": [
+        0,
+        0,
+        23
+      ],
+      "nu": 1,
+      "eta": 1,
+      "tau_over_pi": "0",
+      "seed": 83,
+      "modes": 122,
+      "signed_triples": [
+        328,
+        524,
+        12432
+      ],
+      "Y_squared": 78924,
+      "Z_squared": 596264,
+      "half_gradient_energy_derivative": "-643328",
+      "D1": 596264,
+      "T_near": 22,
+      "T_out": 826,
+      "T_high": 46216,
+      "Q": "6/23",
+      "Qprime": "440269/138",
+      "R": "326281/138",
+      "residuals": {
+        "energy": "0",
+        "gradient": "0",
+        "normal_form": "0",
+        "corrected_energy": "0"
+      }
+    },
+    {
+      "a": [
+        12,
+        6,
+        1
+      ],
+      "nu": 1,
+      "eta": 5,
+      "tau_over_pi": "3/4",
+      "seed": 415,
+      "modes": 122,
+      "signed_triples": [
+        212,
+        640,
+        12432
+      ],
+      "Y_squared": 74998,
+      "Z_squared": 566102,
+      "half_gradient_energy_derivative": "-1626518",
+      "D1": 1628602,
+      "T_near": -306,
+      "T_out": 796,
+      "T_high": -2574,
+      "Q": "-79287829/11639628",
+      "Qprime": "34696784935/23279256",
+      "R": "16166497159/23279256",
+      "residuals": {
+        "energy": "0",
+        "gradient": "0",
+        "normal_form": "0",
+        "corrected_energy": "0"
+      }
+    }
+  ]
+}
